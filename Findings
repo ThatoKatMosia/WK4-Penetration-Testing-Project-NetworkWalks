@@ -1,0 +1,29 @@
+### [Severity: Critical] WA-01: Unauthenticated SQL Database Backup Exposure via Directory Listing
+
+#### Summary
+Directory indexing is enabled on the `/old/` directory of the production LiteSpeed web server, exposing a full SQL database backup (`mediroza_db_backup_2019.sql`) to unauthenticated external users.
+
+#### Impact
+* **Confidentiality:** Any unauthenticated attacker on the internet can directly download the SQL backup file, potentially exposing database schemas, admin credentials, internal configurations, and historical patient records.
+* **CVSS v3.1:** `9.1` (`CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N`)
+
+#### Affected Component(s)
+* **Endpoint:** `GET https://medirozahospital.com`
+* **Server:** LiteSpeed Web Server (Port 443) — Production
+
+#### Steps to Reproduce
+1. Enumerate site paths starting from `https://medirozahospital.com`.
+2. Navigate to `https://medirozahospital.com` in a browser or via `curl` without authentication:
+   ```bash
+   curl -I https://medirozahospital.com
+   ```
+3. Observe `HTTP/1.1 200 OK` and an `Index of //old/` directory listing allowing direct download of `mediroza_db_backup_2019.sql` (2 KB).
+
+#### Remediation
+* [ ] Immediately delete `mediroza_db_backup_2019.sql` and remove the `/old/` directory from the public web root.
+* [ ] Disable directory listing (`Auto Index`) globally in the LiteSpeed Web Server configuration.
+* [ ] Store database backups in encrypted, access-controlled off-server storage.
+
+#### References
+* [OWASP Top 10: A01 Broken Access Control](https://owasp.org) / [A05 Security Misconfiguration](https://owasp.org)
+* [OWASP WSTG-CONF-04](https://owasp.org) | [CWE-548](https://mitre.org) | [CWE-530](https://mitre.org)
