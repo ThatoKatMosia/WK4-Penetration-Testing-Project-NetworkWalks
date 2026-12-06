@@ -1,0 +1,62 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3147 >>
+stream
+0.100 0.380 0.510 rg BT /F2 8 Tf 1 0 0 1 54.0 760.0 Tm (APPLICATION SECURITY  /  PUBLIC-SAFE SUMMARY) Tj ET
+0.100 0.380 0.510 RG 1.2 w 54 749.0 m 558 749.0 l S
+0.080 0.160 0.240 rg BT /F2 22 Tf 1 0 0 1 54.0 719.0 Tm (Security Assessment Summary) Tj ET
+0.350 0.400 0.460 rg BT /F1 10 Tf 1 0 0 1 54.0 698.0 Tm (Anonymized findings and defensive remediation guidance) Tj ET
+0.820 0.860 0.890 RG 1.2 w 54 682.0 m 558 682.0 l S
+0.160 0.210 0.290 rg BT /F1 9.5 Tf 1 0 0 1 54.0 660.0 Tm (This summary shares general defensive lessons from an application security assessment. It is not a) Tj ET
+0.160 0.210 0.290 rg BT /F1 9.5 Tf 1 0 0 1 54.0 646.0 Tm (complete assessment report and does not assert the current security status of any system.) Tj ET
+0.100 0.380 0.510 rg BT /F2 11 Tf 1 0 0 1 54.0 620.0 Tm (AREAS FOR IMPROVEMENT) Tj ET
+0.080 0.160 0.240 rg BT /F2 10 Tf 1 0 0 1 54.0 599.0 Tm (Backup exposure) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 585.0 Tm (Backups and other sensitive files should be kept outside public web roots. Disable directory browsing,) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 573.0 Tm (restrict access to backup storage, and review whether any exposed credentials or records require) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 561.0 Tm (protective action.) Tj ET
+0.080 0.160 0.240 rg BT /F2 10 Tf 1 0 0 1 54.0 541.0 Tm (Document protection) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 527.0 Tm (Do not rely on outdated encryption or predictable shared passwords to protect sensitive documents.) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 515.0 Tm (Enforce authenticated access, use current cryptographic protections where document encryption is) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 503.0 Tm (necessary, and deliver any required credentials securely.) Tj ET
+0.080 0.160 0.240 rg BT /F2 10 Tf 1 0 0 1 54.0 483.0 Tm (Document metadata) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 469.0 Tm (Generated documents should contain only necessary metadata. Remove personal and internal technical) Tj ET
+0.160 0.210 0.290 rg BT /F1 9 Tf 1 0 0 1 66.0 457.0 Tm (details before distribution, and add automated checks to the publishing workflow.) Tj ET
+0.100 0.380 0.510 rg BT /F2 10 Tf 1 0 0 1 54.0 437.0 Tm (PUBLICATION AND STATUS) Tj ET
+0.160 0.210 0.290 rg BT /F1 8.5 Tf 1 0 0 1 54.0 421.0 Tm (This public summary intentionally excludes client and product identifiers, domains, personal or health) Tj ET
+0.160 0.210 0.290 rg BT /F1 8.5 Tf 1 0 0 1 54.0 410.0 Tm (information, credentials, target-specific paths, reproduction instructions, screenshots, and raw datasets. The) Tj ET
+0.160 0.210 0.290 rg BT /F1 8.5 Tf 1 0 0 1 54.0 399.0 Tm (detailed assessment was marked confidential and has not been included in this repository. Remediation and) Tj ET
+0.160 0.210 0.290 rg BT /F1 8.5 Tf 1 0 0 1 54.0 388.0 Tm (retesting status are not established by this summary.) Tj ET
+0.820 0.860 0.890 RG 1.2 w 54 52.0 m 558 52.0 l S
+0.400 0.440 0.490 rg BT /F1 7.5 Tf 1 0 0 1 54.0 36.0 Tm (Public-safe copy. Confidential report and supporting evidence are not included.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3654
+%%EOF
